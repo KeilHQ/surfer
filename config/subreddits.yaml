@@ -1,0 +1,81 @@
+defaults:
+  cooldown_hours: 12
+  max_posts_to_scan: 20
+  min_post_score: 2
+  max_post_age_hours: 48
+  allowed_actions:
+    - browse
+    - read
+    - comment
+
+subreddits:
+  - name: "SaaS"
+    enabled: true
+    sort: "hot"
+    cooldown_hours: 12
+    max_posts_to_scan: 20
+    min_post_score: 2
+    allowed_actions: ["browse", "read", "comment"]
+    custom_rules:
+      - "Focus on real user problems, SaaS workflows, pricing, and honest pros/cons"
+      - "No self-promotion or unsolicited product pitches"
+
+  - name: "AI_Agents"
+    enabled: true
+    sort: "hot"
+    cooldown_hours: 12
+    max_posts_to_scan: 20
+    min_post_score: 2
+    allowed_actions: ["browse", "read", "comment"]
+    custom_rules:
+      - "Discuss practical agent architectures, context/memory, reliability, and tool use"
+
+  - name: "Notion"
+    enabled: true
+    sort: "hot"
+    cooldown_hours: 12
+    max_posts_to_scan: 20
+    min_post_score: 2
+    allowed_actions: ["browse", "read", "comment"]
+    custom_rules:
+      - "Focus on workflows, Notion AI, knowledge management, and honest comparisons"
+
+  - name: "LocalLLaMA"
+    enabled: true
+    sort: "hot"
+    cooldown_hours: 12
+    max_posts_to_scan: 20
+    min_post_score: 2
+    allowed_actions: ["browse", "read", "comment"]
+    custom_rules:
+      - "Be honest about hardware/context/latency tradeoffs"
+
+  - name: "artificial"
+    enabled: true
+    sort: "hot"
+    cooldown_hours: 12
+    max_posts_to_scan: 20
+    min_post_score: 2
+    allowed_actions: ["browse", "read", "comment"]
+    custom_rules:
+      - "Discuss industry shifts, model capabilities, and real-world adoption"
+
+  - name: "productivity"
+    enabled: true
+    sort: "hot"
+    cooldown_hours: 12
+    max_posts_to_scan: 20
+    min_post_score: 2
+    allowed_actions: ["browse", "read", "comment"]
+    custom_rules:
+      - "Discuss practical tools like Notion, Town AI, workflows, and what actually sticks"
+
+  - name: "startups"
+    enabled: true
+    sort: "hot"
+    cooldown_hours: 12
+    max_posts_to_scan: 20
+    min_post_score: 2
+    allowed_actions: ["browse", "read", "comment"]
+    custom_rules:
+      - "Grounded observations on product-market fit, AI adoption, and user feedback"

@@ -1,0 +1,38 @@
+[project]
+name = "reddit-persona-agent"
+version = "0.1.0"
+description = "Autonomous, persona-driven local Reddit browsing and drafting agent"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.20.0",
+    "apscheduler>=3.10.4",
+    "browser-use>=0.1.40",
+    "chromadb>=0.6.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.27.0",
+    "openai>=1.55.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "pyyaml>=6.0.2",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
